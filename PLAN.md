@@ -6,7 +6,7 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 
 ---
 
-## Alternative A: Geometric Shapes (Branch: feature/alternative-a)
+## Alternative A: Geometric Shapes (Branch: `A`)
 
 **Technique**: 100+ procedurally-generated geometric shapes
 
@@ -26,7 +26,7 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 
 ---
 
-## Alternative B: Imported Image Assets (Branch: feature/alternative-b)
+## Alternative B: Imported Image Assets (Branch: `B`)
 
 **Technique**: 2+ imported images positioned on/around the face
 
@@ -47,7 +47,7 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 
 ---
 
-## Alternative C: Advanced Graphics (Branch: feature/alternative-c)
+## Alternative C: Advanced Graphics (Branch: `C`)
 
 **Technique**: Gradients and Bézier curves for artistic effects
 
@@ -69,11 +69,22 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 
 ## Exploration Status
 
-| Alternative | Branch                | Commits  | Status       | Notes              |
-| ----------- | --------------------- | -------- | ------------ | ------------------ |
-| A           | feature/alternative-a | [P], [A] | _To explore_ | Geometric shapes   |
-| B           | feature/alternative-b | [P], [B] | _To explore_ | Image assets       |
-| C           | feature/alternative-c | [P], [C] | _To explore_ | Gradients & curves |
+| Alternative | Branch | Commits  | Status   | Notes                                             |
+| ----------- | ------ | -------- | -------- | ------------------------------------------------- |
+| A           | `A`    | [P], [A] | Explored | 130 triangles form brows and decorative accents   |
+| B           | `B`    | [P], [B] | Explored | Coast photo headband and circular slug-logo badge |
+| C           | `C`    | [P], [C] | Explored | Red-to-black halo and Bézier-curve hair           |
+
+### Exploration notes
+
+- **A:** The original idea of a surrounding geometric pattern became 130
+  procedural triangles: 40 form the eyebrows, with the remaining triangles
+  used for freckles, top and bottom borders, and cheek accents.
+- **B:** The two supplied image files were both used: the coast photo is clipped
+  into a headband, and the slug logo is clipped into a circular badge. The
+  existing asset URL declaration supported the imports without modification.
+- **C:** The red-to-black gradient is used on a halo and swept hair shape;
+  additional Bézier paths provide curved hair details.
 
 ---
 
