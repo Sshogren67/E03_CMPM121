@@ -100,10 +100,8 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 
 ## Final Decision (Updated in Step 9)
 
-_To be completed after exploring all alternatives._
+**Chosen alternative**: Chose to go with option B: Coast photo headband and circular slug-logo badge
 
-**Chosen alternative**: _TBD_
-
-**Reasoning**: _TBD_
+**Reasoning**: I liked the look and style of the face the best using this option.
 
 AI used to help write the plan document.
