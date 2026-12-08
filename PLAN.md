@@ -103,5 +103,9 @@ Explore three alternative visual enhancements to the neutral portrait using diff
 **Chosen alternative**: Chose to go with option B: Coast photo headband and circular slug-logo badge
 
 **Reasoning**: I liked the look and style of the face the best using this option.
+The coast photo and slug logo give it a recognizable image-based look. In
+comparison, A uses procedural triangles for its decorative details, while C
+uses gradients and curved paths for its hair and halo. B relies on image files,
+whereas A and C draw their additions directly in SVG.
 
 AI used to help write the plan document.
